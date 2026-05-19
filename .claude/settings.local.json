@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const { PDFParse } = require\\(''pdf-parse''\\); const p = new PDFParse\\(\\); console.log\\(typeof p.parse\\)\")",
+      "Bash(node -e \"const { PDFParse } = require\\(''pdf-parse''\\); const inst = new PDFParse\\(\\); console.log\\(Object.getOwnPropertyNames\\(Object.getPrototypeOf\\(inst\\)\\)\\)\")",
+      "Bash(node -e \":*)",
+      "Bash(node -e \"const d=require\\(''''fs''''\\).readFileSync\\(''''/dev/stdin'''',''''utf8''''\\); const j=JSON.parse\\(d\\); console.log\\(j.version, j.main, j.exports\\)\")",
+      "Bash(node -e \"const pkg = require\\(''c:/wamp64/www/job-hunter/node_modules/pdf-parse/package.json''\\); console.log\\(pkg.version, pkg.main\\)\")",
+      "Bash(node -e \"const p = require\\(''pdf-parse''\\); console.log\\(typeof p, require\\(''./node_modules/pdf-parse/package.json''\\).version\\)\")",
+      "Bash(curl -s \"http://localhost:5000/api/jobs?limit=10000\")",
+      "Bash(node -e \"const d=require\\(''''fs''''\\).readFileSync\\(0,''''utf8''''\\); console.log\\(''''rows:'''', JSON.parse\\(d\\).length\\)\")",
+      "Bash(ls c:/wamp64/www/job-hunter/*.js c:/wamp64/www/job-hunter/*.json)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(curl -s -X POST http://localhost:5000/api/scrape/companies -H \"Content-Type: application/json\" -d '{\"\"maxCompanies\"\":3}')",
+      "Bash(cmd //c \"taskkill /PID 33676 /F\")",
+      "Bash(curl -s -X POST http://localhost:5000/api/scrape/companies -H \"Content-Type: application/json\" -d '{\"\"maxCompanies\"\":5, \"\"location\"\":\"\"Kochi\"\"}')",
+      "Bash(curl -s \"http://localhost:5000/api/companies?limit=10\")",
+      "Bash(curl -s \"http://localhost:5000/api/companies?limit=5\")",
+      "Read(//c/wamp64/www/job-hunter/**)",
+      "Bash(curl -s -X POST http://localhost:5000/api/apply/send -H \"Content-Type: application/json\" -d '{\"\"companyName\"\":\"\"Test Co\"\",\"\"hrEmail\"\":\"\"test@example.com\"\",\"\"customSubject\"\":\"\"Test\"\",\"\"customBody\"\":\"\"Test body\"\"}')",
+      "Bash(curl -s http://localhost:5000/api/jobs?limit=5)",
+      "Bash(lsof -ti:3000,3001,5000)",
+      "Bash(xargs kill:*)",
+      "Bash(mysql -u root job_hunter -e \"SELECT COUNT\\(*\\) as total FROM companies; SELECT COUNT\\(*\\) as contacts FROM contacts;\")",
+      "Bash(grep -n \"GET.*companies\\\\|SELECT.*companies\\\\|fetchCompanies\\\\|/api/companies\" c:/wamp64/www/job-hunter/routes/*.js)",
+      "Bash(curl -s \"http://localhost:5000/api/companies?limit=10000\")",
+      "Bash(node -e \"const d=require\\(''''fs''''\\).readFileSync\\(''''/dev/stdin'''',''''utf8''''\\); try{const j=JSON.parse\\(d\\); console.log\\(''''Total companies in DB:'''', j.length\\); if\\(j.length>0\\) console.log\\(''''Sample:'''', JSON.stringify\\(j[0]\\)\\)}catch\\(e\\){console.log\\(''''Raw:'''', d.slice\\(0,300\\)\\)}\")",
+      "Bash(curl -s \"http://localhost:5000/api/companies?limit=10000\" -o \"C:/Users/sonam/AppData/Local/Temp/companies.json\")",
+      "Bash(node -e \"const j=require\\(''C:/Users/sonam/AppData/Local/Temp/companies.json''\\); console.log\\(''Total:'', j.length\\); if\\(j.length\\) console.log\\(''First:'', j[0].company_name, ''| city:'', j[0].city\\)\")",
+      "Bash(curl -s \"http://localhost:5000/api/companies?limit=10000&city=Kochi\" -o \"C:/Users/sonam/AppData/Local/Temp/kochi.json\")",
+      "Bash(node -e \"const j=require\\(''C:/Users/sonam/AppData/Local/Temp/kochi.json''\\); console.log\\(''Kochi companies:'', j.length\\)\")",
+      "Bash(node -e \"const j=require\\(''C:/Users/sonam/AppData/Local/Temp/companies.json''\\); const nullCity=j.filter\\(c=>!c.city\\); const withCity=j.filter\\(c=>c.city\\); console.log\\(''No city:'', nullCity.length\\); const cities=[...new Set\\(withCity.map\\(c=>c.city\\)\\)]; console.log\\(''Cities:'', cities\\)\")",
+      "Bash(node -p \"const j=require\\(''C:/Users/sonam/AppData/Local/Temp/companies.json''\\); const nc=j.filter\\(c=>!c.city\\).length; const wc=j.filter\\(c=>c.city\\); const cities=[...new Set\\(wc.map\\(c=>c.city\\)\\)]; JSON.stringify\\({noCity:nc,withCity:wc.length,cities}\\)\")"
+    ],
+    "additionalDirectories": [
+      "\\tmp"
+    ]
+  }
+}
