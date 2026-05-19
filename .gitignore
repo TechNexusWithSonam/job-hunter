@@ -4,3 +4,12 @@ frontend/node_modules/
 .DS_Store
 *.log
 frontend/build/
+uploads/
+data/
+pdfs/
+reports/
+test-*.js
+test-*.html
+test-*.json
+test-*.txt
+.claude/

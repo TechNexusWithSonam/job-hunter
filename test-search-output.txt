@@ -1,5 +1,0 @@
---- Testing Google ---
-Google results: 0
-[]
---- Testing DuckDuckGo ---
-DDG failed: timeout of 12000ms exceeded
